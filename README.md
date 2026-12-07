@@ -16,7 +16,7 @@ I'm a software engineer based in Istanbul with 7+ years of experience building a
 
 Lately most of my time goes into bringing AI into real products: LLM integrations, semantic search, and multilingual assistants (Arabic, Turkish, English).
 
-- 🏢 Laravel Developer at **Turkish Marketer**, responsible for the application
+- 🏢 Laravel Developer at **[Turkish Marketer](https://turkishmarketer.com/en)**, responsible for the application
 - 🧩 Owner of **[Codliy](https://codliy.com)**, where I deliver client projects
 - 🎓 M.Sc. student in Artificial Intelligence
 - 🌍 Istanbul, Türkiye · Arabic, English, Turkish
@@ -25,9 +25,9 @@ Lately most of my time goes into bringing AI into real products: LLM integration
 
 | Project | What it is | My role |
 | --- | --- | --- |
-| **Turkish Marketer** | B2B SaaS for Turkish exporters and their international buyers: CRM, WhatsApp Business API, and marketing automation | Laravel development, AWS production and staging environments, DNS and Cloudflare, AI features and product semantic search |
-| **Syrian Made · صناعة سورية** | National "Made in Syria" product certification platform: multi-step application wizard, local-content calculation, committee decisions, certificates, online payments, bilingual AR/EN CMS | Architecture and full-stack development (modular Laravel, Livewire) |
-| **SASMO** | Platform for the Syrian Arab Organization for Standardization and Metrology (quality and standards) | Rebuilt the platform: fixed security vulnerabilities, refactored and improved the codebase, and shipped a new brand and design |
+| **[Turkish Marketer](https://turkishmarketer.com/en)** | B2B SaaS for Turkish exporters and their international buyers: CRM, WhatsApp Business API, and marketing automation | Laravel development, AWS production and staging environments, DNS and Cloudflare, AI features and product semantic search |
+| **[Syrian Made · صناعة سورية](https://syrian-made.gov.sy/ar)** | National "Made in Syria" product certification platform: multi-step application wizard, local-content calculation, committee decisions, certificates, online payments, bilingual AR/EN CMS | Architecture and full-stack development (modular Laravel, Livewire) |
+| **[SASMO](https://sasmo.gov.sy/)** | Platform for the Syrian Arab Organization for Standardization and Metrology (quality and standards) | Rebuilt the platform: fixed security vulnerabilities, refactored and improved the codebase, and shipped a new brand and design |
 | **[Codliy](https://codliy.com)** | Software company for custom web platforms and client projects | Owner; built the platform myself |
 | **[Tagiy](https://tagiy.com/en)** | Digital business card platform built around NFC cards: a free online profile with contact details, links, and files, shared by NFC tap, QR code, or link, with a dashboard for managing collected contacts. Available in English, Arabic, and Turkish | My own product, designed and built end to end |
 
