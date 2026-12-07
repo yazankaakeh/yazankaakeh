@@ -5,6 +5,7 @@
   <a href="https://www.linkedin.com/in/yazan-kaakeh-470680149/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://codliy.com"><img src="https://img.shields.io/badge/Codliy-4f46e5?style=for-the-badge" alt="Codliy" /></a>
   <a href="mailto:yazanka187@gmail.com"><img src="https://img.shields.io/badge/Email-0891b2?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://t.me/yazanka187"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
   <a href="https://x.com/KaakehYazan"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
 </p>
 
@@ -25,7 +26,7 @@ Lately most of my time goes into bringing AI into real products: LLM integration
 
 | Project | What it is | My role |
 | --- | --- | --- |
-| **[Turkish Marketer](https://turkishmarketer.com/en)** | B2B SaaS for Turkish exporters and their international buyers: CRM, WhatsApp Business API, and marketing automation | Laravel development, AWS production and staging environments, DNS and Cloudflare, AI features and product semantic search |
+| **[Turkish Marketer](https://turkishmarketer.com/en)** | B2B SaaS for Turkish exporters and their international buyers: CRM, WhatsApp Business API, and marketing automation | Laravel development, AWS production and staging environments, DNS and Cloudflare, AI features and product semantic search, application security |
 | **[Syrian Made · صناعة سورية](https://syrian-made.gov.sy/ar)** | National "Made in Syria" product certification platform: multi-step application wizard, local-content calculation, committee decisions, certificates, online payments, bilingual AR/EN CMS | Architecture and full-stack development (modular Laravel, Livewire) |
 | **[SASMO](https://sasmo.gov.sy/)** | Platform for the Syrian Arab Organization for Standardization and Metrology (quality and standards) | Rebuilt the platform: fixed security vulnerabilities, refactored and improved the codebase, and shipped a new brand and design |
 | **[Codliy](https://codliy.com)** | Software company for custom web platforms and client projects | Owner; built the platform myself |
