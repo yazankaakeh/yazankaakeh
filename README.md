@@ -1,56 +1,58 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Yazan Kaakeh
-====================================================================================================================================
+<h1 align="center">Yazan Kaakeh</h1>
+<h3 align="center">Software Engineer · Laravel · Cloud Infrastructure · Applied AI</h3>
 
-FullStack Developer
--------------------
-
-Experienced Laravel Developer with Frontend Proficiency and Linux Expertise
-
-Are you seeking a seasoned Laravel developer with a wealth of experience in backend development, coupled with a strong frontend skill set and Linux proficiency? Look no further! With over five years of hands-on experience in the industry, I bring a comprehensive understanding of Laravel framework intricacies, coupled with a keen eye for frontend design and a solid grasp of Linux environments.
-
-
-* 🌍  I'm based in Türkiye
-* ✉️  You can contact me at [yazanka187@gmail.com](mailto:yazanka187@gmail.com)
-* 🚀  I'm currently working on [Tagiy](http://tagiy.com)
-* 🧠  I'm learning NextJs, CI/CD
-* 🤝  I'm open to collaborating on interesting projects
-
-<a href="https://www.x.com/KaakehYazan" target="_blank" rel="noreferrer"><img
-src="https://img.shields.io/twitter/follow/KaakehYazan?logo=twitter&style=for-the-badge&color=0891b2&labelColor=1c1917"
-/></a>
-
-### Skills
-
-
-<p align="left">
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript" /></a><a href="https://www.php.net/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/php-colored.svg" width="36" height="36" alt="PHP" /></a><a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg" width="36" height="36" alt="TypeScript" /></a><a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" width="36" height="36" alt="Git" /></a><a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" height="36" alt="HTML5" /></a><a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" width="36" height="36" alt="React" /></a><a href="https://nextjs.org/docs" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nextjs-colored-dark.svg" width="36" height="36" alt="NextJs" /></a><a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" width="36" height="36" alt="CSS3" /></a><a href="https://jquery.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/jquery-colored.svg" width="36" height="36" alt="JQuery" /></a><a href="https://sass-lang.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/sass-colored.svg" width="36" height="36" alt="Sass" /></a><a href="https://getbootstrap.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/bootstrap-colored.svg" width="36" height="36" alt="Bootstrap" /></a><a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tailwindcss-colored.svg" width="36" height="36" alt="TailwindCSS" /></a><a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mongodb-colored.svg" width="36" height="36" alt="MongoDB" /></a><a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" width="36" height="36" alt="MySQL" /></a><a href="https://laravel.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/laravel-colored.svg" width="36" height="36" alt="Laravel" /></a><a href="https://www.linux.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/linux-colored.svg" width="36" height="36" alt="Linux" /></a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/yazan-kaakeh-470680149/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://codliy.com"><img src="https://img.shields.io/badge/Codliy-4f46e5?style=for-the-badge" alt="Codliy" /></a>
+  <a href="mailto:yazanka187@gmail.com"><img src="https://img.shields.io/badge/Email-0891b2?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://x.com/KaakehYazan"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
 </p>
 
+---
 
-### Socials
+## About
 
-<p align="left"> <a href="https://www.dev.to/yazankaakeh" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/devdotto-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/devdotto.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/devdotto.svg" width="32" height="32" /> </picture> </a> <a href="https://www.facebook.com/yazan.kaakeh.562/" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook.svg" width="32" height="32" /> </picture> </a> <a href="https://www.github.com/yazankaakeh" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /> </picture> </a> <a href="http://www.instagram.com/yazankaakeh/" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="undefined" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram.svg" width="32" height="32" /> </picture> </a> <a href="https://www.linkedin.com/in/yazan-kaakeh-470680149/" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /> </picture> </a> <a href="http://www.medium.com/@yazanka187" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/medium-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/medium.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/medium.svg" width="32" height="32" /> </picture> </a> <a href="https://www.stackoverflow.com/users/12735372/yazan-kaake" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="undefined" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/stackoverflow.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/stackoverflow.svg" width="32" height="32" /> </picture> </a> <a href="https://www.x.com/KaakehYazan" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter.svg" width="32" height="32" /> </picture> </a> <a href="https://www.threads.net/@yazankaakeh" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/threads-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/threads.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/threads.svg" width="32" height="32" /> </picture> </a></p>
+I'm a software engineer based in Istanbul with 7+ years of experience building and running production web platforms. My core stack is Laravel, and I own the work end to end: architecture, backend, frontend, and the AWS infrastructure it runs on.
 
-### Badges
+Lately most of my time goes into bringing AI into real products: LLM integrations, semantic search, and multilingual assistants (Arabic, Turkish, English).
 
-<b>My GitHub Stats</b>
+- 🏢 Laravel Developer & IT at **Turkish Marketer**
+- 🧩 Owner of **[Codliy](https://codliy.com)**, where I deliver client projects
+- 🎓 M.Sc. student in Artificial Intelligence
+- 🌍 Istanbul, Türkiye · Arabic, English, Turkish
 
-<a href="http://www.github.com/yazankaakeh"><img src="https://github-readme-stats.vercel.app/api?username=yazankaakeh&show_icons=true&hide=&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&show_icons=true" alt="yazankaakeh's GitHub stats" /></a>
+## Work
 
-<a href="http://www.github.com/yazankaakeh"><img src="https://github-readme-streak-stats.herokuapp.com/?user=yazankaakeh&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a>
+| Project | What it is | My role |
+| --- | --- | --- |
+| **Turkish Marketer** | B2B SaaS for Turkish exporters and their international buyers: CRM, WhatsApp Business API, and marketing automation | Laravel development, AWS production and staging environments, DNS and Cloudflare, AI features and product semantic search |
+| **Syrian Made · صناعة سورية** | National "Made in Syria" product certification platform: multi-step application wizard, local-content calculation, committee decisions, certificates, online payments, bilingual AR/EN CMS | Architecture and full-stack development (modular Laravel, Livewire) |
+| **SASMO** | Platform for the Syrian Arab Organization for Standardization and Metrology (quality and standards) | Rebuilt the platform: fixed security vulnerabilities, refactored and improved the codebase, and shipped a new brand and design |
+| **[Codliy](https://codliy.com)** | Software company for custom web platforms and client projects | Owner; built the platform myself |
+| **[Tagiy](https://tagiy.com/en)** | Digital business card platform built around NFC cards: a free online profile with contact details, links, and files, shared by NFC tap, QR code, or link, with a dashboard for managing collected contacts. Available in English, Arabic, and Turkish | My own product, designed and built end to end |
 
-<a href="http://www.github.com/yazankaakeh"><img src="https://github-readme-activity-graph.cyclic.app/graph?username=yazankaakeh&bg_color=1c1917&color=ffffff&line=0891b2&point=ffffff&area_color=1c1917&area=true&hide_border=true&custom_title=GitHub%20Commits%20Graph" alt="GitHub Commits Graph" /></a>
+## Tech Stack
 
-<a href="https://github.com/yazankaakeh" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yazankaakeh&langs_count=10&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
+<p>
+  <img src="https://skillicons.dev/icons?i=laravel,php,mysql,redis,js,ts,react,nextjs,tailwind,bootstrap,aws,cloudflare,linux,git&perline=7" alt="Tech stack" />
+</p>
 
-<b>Top Repositories</b>
+**Backend:** Laravel, PHP, Livewire, REST APIs, queues and scheduling, MySQL, Redis  
+**Frontend:** JavaScript, TypeScript, React, Next.js, Tailwind CSS  
+**Cloud & Ops:** AWS (EC2), CloudPanel, Cloudflare, DNS, Linux  
+**AI:** LLM integration, embeddings and vector search (Qdrant), multilingual assistants
 
-<div width="100%" align="center"><a href="https://github.com/yazankaakeh/https://github.com/yazankaakeh/idle-wings-cms" align="left"><img align="left" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=yazankaakeh&repo=https://github.com/yazankaakeh/idle-wings-cms&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en" /></a></div><br /><br /><br /><br /><br /><br /><br />
+## Education
 
-### Support Me
+- **M.Sc. in Artificial Intelligence**, Bahçeşehir University (BAU), Istanbul · in progress
+- **Bachelor's in Software Engineering**, University of Greater Manchester (formerly University of Bolton), UK
 
-<ul style="list-style-type: none; margin: 0;">
+## GitHub Activity
 
-<li style="display: inline-block; margin-right: 0.25rem;"><a href="https://www.buymeacoffee.com/yazankaakeh"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" width="150"/></a></li>
+<p>
+  <img src="https://streak-stats.demolab.com/?user=yazankaakeh&hide_border=true&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&stroke=ffffff" alt="GitHub streak" />
+</p>
 
-</ul>
+---
+
+<p align="center">Open to collaboration and freelance work · <a href="mailto:yazanka187@gmail.com">yazanka187@gmail.com</a></p>
