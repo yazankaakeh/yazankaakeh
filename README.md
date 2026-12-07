@@ -16,7 +16,7 @@ I'm a software engineer based in Istanbul with 7+ years of experience building a
 
 Lately most of my time goes into bringing AI into real products: LLM integrations, semantic search, and multilingual assistants (Arabic, Turkish, English).
 
-- 🏢 Laravel Developer & IT at **Turkish Marketer**
+- 🏢 Laravel Developer at **Turkish Marketer**, responsible for the application
 - 🧩 Owner of **[Codliy](https://codliy.com)**, where I deliver client projects
 - 🎓 M.Sc. student in Artificial Intelligence
 - 🌍 Istanbul, Türkiye · Arabic, English, Turkish
