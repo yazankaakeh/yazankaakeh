@@ -2,7 +2,7 @@
 <h3 align="center">Software Engineer · Laravel · Cloud Infrastructure · Applied AI</h3>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/yazan-kaakeh-470680149/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/yazankaakeh/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://codliy.com"><img src="https://img.shields.io/badge/Codliy-4f46e5?style=for-the-badge" alt="Codliy" /></a>
   <a href="mailto:yazanka187@gmail.com"><img src="https://img.shields.io/badge/Email-0891b2?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://t.me/yazanka187"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
